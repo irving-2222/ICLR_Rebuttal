@@ -28,6 +28,12 @@ The two extracts retain the original printed page numbers, text, figures, and pa
 
 完整 PDF 来自 OpenReview 实际投稿文件；正文与附录拆分版保留原页码和排版。准备 rebuttal 时，请按论文印刷页码引用。
 
+## Talk slides / 分享幻灯片
+
+- [CoEvoMed_ICLR2027_talk.pptx](slides/CoEvoMed_ICLR2027_talk.pptx): 20 slides for a 25-minute talk, with speaker notes. Figures, tables and quoted text are cropped from `CoEvoMed_final.pdf`.
+
+20 页，按 25 分钟准备，每页附讲稿备注；图、表和原文截图取自 `CoEvoMed_final.pdf`。
+
 ## Code demo / 演示代码
 
 - [Browsable source and instructions](code/CoEvoMed_ICLR2027/README.md)
